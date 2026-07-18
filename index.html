@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>매일 상식 보물상자</title>
+<style>
+  :root {
+    --bg: #f7f8f5;
+    --card: #ffffff;
+    --text: #1a1f1a;
+    --sub: #6b756b;
+    --accent: #2E7D32;
+    --line: #e6e9e4;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #14171a;
+      --card: #1e2227;
+      --text: #eef2ee;
+      --sub: #9aa39a;
+      --accent: #6cc06f;
+      --line: #2c323a;
+    }
+  }
+  * { box-sizing: border-box; -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans KR", sans-serif;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .wrap { max-width: 480px; padding: 40px 24px; text-align: center; }
+  .logo { width: 96px; height: 96px; border-radius: 22px; box-shadow: 0 8px 24px rgba(0,0,0,.12); }
+  h1 { font-size: 24px; font-weight: 900; margin: 20px 0 6px; }
+  .desc { color: var(--sub); font-size: 15px; margin: 0 0 28px; line-height: 1.7; }
+  .links { display: flex; flex-direction: column; gap: 12px; }
+  .links a {
+    display: block;
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 16px;
+    color: var(--text);
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 16px;
+  }
+  .links a:active { transform: scale(.99); }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <img class="logo" src="icon-600.png" alt="매일 상식 보물상자 로고" />
+    <h1>매일 상식 보물상자</h1>
+    <p class="desc">매일 상식 5문제 풀고 보물상자 받기.<br />앱인토스에서 만나요.</p>
+    <div class="links">
+      <a href="terms.html">이용약관</a>
+      <a href="privacy.html">개인정보처리방침</a>
+    </div>
+  </div>
+</body>
+</html>
